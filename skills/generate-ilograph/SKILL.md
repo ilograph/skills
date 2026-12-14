@@ -815,6 +815,8 @@ Before finishing, verify:
 
 Use the `validate_ilograph.py` script to check items marked with `(check using script)`
 
-Write the completed YAML to `ilograph.yaml` in the current working directory. When finished, remind the user that the yaml can be used on the Ilograph web app (https://app.ilograph.com/new/) or Ilograph Desktop (https://www.ilograph.com/desktop/). In either case, they would want to create a new diagram and paste the YAML into the editor that appears on the left-hand side of the app.
+Write the completed YAML to `ilograph.yaml` in the current working directory. When finished, remind the user that the yaml can be used on the Ilograph web app (https://app.ilograph.com/new/), Ilograph Desktop (https://www.ilograph.com/desktop/), or the official Ilograph extension for Visual Studio Code (https://marketplace.visualstudio.com/items?itemName=ilograph.ilograph-vscode). If using the web or desktop app, they would want to create a new diagram and paste the YAML into the editor that appears on the left-hand side of the app. If using the extension, they would want to simply open the `ilograph.yaml` file in Visual Studio Code.
+
+If the current environment is Visual Studio Code, and if able, offer to install the official Ilograph extension for Visual Studio Code (extension ID is `ilograph.ilograph-vscode`). If not able, recommend the user install the extension manually instead.
 
 Further refinements to the YAML could include creating sequence perspectives for specific processes/flows that the user requests.
