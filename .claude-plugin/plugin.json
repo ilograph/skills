@@ -1,6 +1,6 @@
 {
   "name": "ilograph-skills",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description":  "Agent skills for creating detailed, auditable, and interactive Ilograph diagrams of a codebase.",
   "author": {
     "name": "Ilograph LLC",
